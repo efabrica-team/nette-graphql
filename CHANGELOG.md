@@ -1,6 +1,9 @@
 # Changelog
 
 ## [Unreleased]
+### Added
+- Support for `efabrica/graphql:^0.3` (PHP 8.4 and PHP 8.5)
+
 ## [0.2.6] - 2024-04-24
 ### Changed
 - NetteDatabaseSchemaLoader is not more marked as final
